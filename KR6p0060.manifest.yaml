@@ -1,0 +1,73 @@
+canonical_identifier: bkk:krp/KR6p0060/v1
+canonical_location: https://kanripo.org/bkk/KR6p0060/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 淨土簡要錄
+  identifiers:
+    alt_id:
+    - X61n1155
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X61/X61n1155.xml
+    old_id: X61n1155
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0060_000.yaml, hash: 'sha256:4214b322a7060970a60705a6955d39ec346af972817ce2cca76f98907a03d9c8'}
+  - {seq: 1, filename: KR6p0060_001.yaml, hash: 'sha256:0e05c040737d986fbfb65b8d27abad8c7a6671e553a00167d34dee782d8cfae3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0060_000.markers.yaml, hash: 'sha256:b39a7067b3b71f64db5423e5c0150de1685a7adff772289d8feb4226b390df25'}
+  - {seq: 1, role: markers, filename: assets/KR6p0060_001.markers.yaml, hash: 'sha256:fefe19ea89db2c13b72bf58e6e19f372e400dcd03fbb29e0c2c14d5b512358d0'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6p0060_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1155-A 淨土簡要錄序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0060_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 14552
+  label: 淨土簡要錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0060_X_001-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 淨土簡要錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0060_X_001-mulu-2
+    span:
+    - body
+    - 14314
+    - 14314
+  label: No. 1155-B
+  type: mulu
+  level: 1
+hash: sha256:e25e58f7bba814011434c04f36a8bc97a9df9c58cb0f0847e77c3f49ccc4e6ca
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
