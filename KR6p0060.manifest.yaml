@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0060_000.yaml, hash: 'sha256:81e371d74ce23ceb3a91c10d079df41e56cfaed2e0d0f67772515e251c32f6ae'}
+  - {seq: 0, filename: KR6p0060_000.yaml, hash: 'sha256:aea85beffda66ccd780dfaecbecd4db3d596730377a9fb4c6e146536bf0b8a56'}
   - {seq: 1, filename: KR6p0060_001.yaml, hash: 'sha256:f4166e25c6ba101c872e19b0c59a1a6df54dee7d00bf34679215cd75bcbffc23'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0060_000.markers.yaml, hash: 'sha256:90df7ae1512a645092f10e32b0639dd5bcdb8ce50bff3f695600d9751825eb99'}
+  - {seq: 0, role: markers, filename: assets/KR6p0060_000.markers.yaml, hash: 'sha256:2727f3683e62aa4e2387b33d0f912704931be63ddb099eef63917705fa0b62a5'}
   - {seq: 1, role: markers, filename: assets/KR6p0060_001.markers.yaml, hash: 'sha256:cc577f8d9900d331af77d34fd33f546fcbc25b55ed79100cf5a9440034342f1c'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6p0060_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1155-A 淨土簡要錄序
@@ -67,7 +67,7 @@ table_of_contents:
   label: No. 1155-B
   type: mulu
   level: 1
-hash: sha256:448002be03168bd2aea3902a90ccb4d2e8f589d0e6e0261a27924cfff2ae92fe
+hash: sha256:4a401832757da3dc6ef228dafa97870eb30f43b222ace96dc204886735e4c010
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
